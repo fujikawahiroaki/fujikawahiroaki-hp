@@ -4,8 +4,9 @@ title: 報文・短報
 permalink: /papers/
 ---
 
-# 報文・短報など(27)
+# 報文・短報など(28)
 
+- Hisamatsu, S. & H. Fujikawa, 2026. New Record of *Cyllodes* *pseudoliteratus* Kirejtshuk, 2005 (Coleoptera, Nitidulidae, Nitidulinae) from Japan. Elytra, New Series, 16(2): 257–258.
 - 藤川浩明・小松拓実・青井光太郎・波多野幸希・梅田晴行・棚原怜央, 2026. 奄美群島枝手久島におけるゴミムシダマシ科甲虫30種の分布記録. Nature of Kagoshima, (53): 77–89.
 - 小松拓実・梅田晴行・藤川浩明・棚原怜央・波多野幸希・青井光太郎, 2025. 奄美群島枝手久島におけるコガネムシ上科の分布記録. Fauna Ryukyuana, (77): 47–61.
 - 吉武　啓・青柳　克・島田元気・玉城康高・藤川浩明・中原直子・松村雅史, 2025. 沖縄島における外来種ビサヤアカアシカタゾウムシの分布拡大（続報）. 月刊むし, (652): 30–37.
